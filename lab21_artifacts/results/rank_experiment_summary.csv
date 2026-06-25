@@ -1,0 +1,4 @@
+rank,alpha,trainable_params,train_time_min,peak_vram_gb,eval_loss,eval_perplexity,adapter_path
+8,16,1843200,3.6664617737134297,7.203337728,1.537980079650879,4.655177679722105,/kaggle/working/lab21_lora_t4_optimized/adapters/r8
+16,32,3686400,3.7895571192105613,6.60356864,1.5079506635665894,4.5174634991194464,/kaggle/working/lab21_lora_t4_optimized/adapters/r16
+64,128,14745600,3.6914855162302653,7.98635776,1.4771530628204346,4.380457026174792,/kaggle/working/lab21_lora_t4_optimized/adapters/r64
